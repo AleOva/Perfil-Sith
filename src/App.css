@@ -1,0 +1,53 @@
+.App {
+  background-color: #000000; /* Fondo negro como respaldo */
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* Centra verticalmente */
+  align-items: center; /* Centra horizontalmente */
+  margin: 0; /* Elimina márgenes predeterminados */
+  padding: 0; /* Elimina rellenos predeterminados */
+  width: 100%; /* Asegura que ocupe todo el ancho */
+}
+.sith-content {
+  text-align: center;
+  padding: 20px;
+  background: rgba(0, 0, 0, 0.7);
+  width: 80%;
+  max-width: 600px;
+  margin: 0 auto; /* Centrado horizontal */
+  position: relative;
+  left: 50%;
+  transform: translateX(-50%); /* Corrige el centrado */
+}
+h1 {
+  font-size: 2.5em;
+  color: #ff0000; /* Rojo Sith para el título */
+  text-shadow: 2px 2px 4px #000000;
+  margin-bottom: 20px;
+}
+.sith-content p {
+  font-size: 1.5em;
+  margin: 10px 0;
+  position: relative;
+  display: inline-block;
+}
+.sith-content p::after {
+  content: '';
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background: linear-gradient(to right, transparent, #ff0000, transparent);
+  box-shadow: 0 0 10px #ff0000; /* Iluminación roja debajo */
+}
+.image-container {
+  margin-top: 20px; /* Espacio entre el texto y la imagen */
+  text-align: center; /* Centra la imagen horizontalmente */
+}
+.sith-image {
+  max-width: 100%; /* La imagen se ajusta al ancho del contenedor */
+  height: auto;
+  border: 2px solid #ff0000; /* Borde rojo Sith */
+}
